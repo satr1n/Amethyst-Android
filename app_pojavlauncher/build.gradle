@@ -149,7 +149,7 @@ android {
             resValue "string", "app_name", "VyolithLauncher"
             resValue "string", "app_short_name", "VyolithLauncher"
             resValue 'string', 'storageProviderAuthorities', 'org.angelauramc.vyolithlauncher.scoped.gamefolder'
-            resValue 'string', 'application_package', 'org.angelauramc.vyolithlauncher'
+            resValue 'string', 'application_package', 'org.angelauramc.amethyst'
         }
         gplay {
             initWith release
